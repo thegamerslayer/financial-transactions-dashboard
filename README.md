@@ -85,8 +85,7 @@ Detected revenue fluctuations impacting overall performance
 
 ⚠️ Note
 
-Due to dataset size limitations, the full dataset is not uploaded to this repository. A sample dataset or dashboard file is provided for demonstration.
-
+Due to dataset size limitations, the full dataset is not uploaded to this repository. 
 
 
 👤 Author
